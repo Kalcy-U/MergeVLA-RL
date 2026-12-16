@@ -1,0 +1,6 @@
+step,split,norm_md5_ok,overall,num_traj,t0_boxclose,t1_disassemble,t2_handinsert,t3_pickplacewall,t4_stickpull
+2000,ID_fewshot5,YES,0.178,500,0.11,0.23,0.25,0.27,0.03
+4000,ID_fewshot5,YES,0.258,500,0.05,0.12,0.32,0.67,0.13
+6000,ID_fewshot5,YES,0.356,500,0.01,0.57,0.54,0.58,0.08
+8000,ID_fewshot5,YES,0.282,500,0.03,0.22,0.43,0.68,0.05
+10000,ID_fewshot5,YES,0.25,500,0.,0.26,0.36,0.58,0.05

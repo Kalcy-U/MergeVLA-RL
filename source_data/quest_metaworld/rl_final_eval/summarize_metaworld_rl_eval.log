@@ -1,0 +1,27 @@
+[info] root=experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45
+[info] model_globs=['eval_early_rl_e109_seed*', 'eval_best_rl_e119_seed*', 'eval_merged_rl_e119_seed*']
+[info] success_key=rollout/overall_success_rate
+
+Per-seed overall success rates
+model	seed	overall_success_rate
+eval_best_rl_e119	0	0.760000000
+eval_best_rl_e119	10	0.692000000
+eval_best_rl_e119	100	0.714666667
+eval_best_rl_e119	1000	0.689333333
+eval_best_rl_e119	10000	0.721333333
+eval_early_rl_e109	0	0.794666667
+eval_early_rl_e109	10	0.717333333
+eval_early_rl_e109	100	0.736000000
+eval_early_rl_e109	1000	0.746666667
+eval_early_rl_e109	10000	0.750666667
+eval_merged_rl_e119	0	0.818666667
+eval_merged_rl_e119	10	0.753333333
+eval_merged_rl_e119	100	0.748000000
+eval_merged_rl_e119	1000	0.768000000
+eval_merged_rl_e119	10000	0.786666667
+
+Aggregate across seeds
+model	n_seeds	seeds	mean	variance_population	variance_sample
+eval_best_rl_e119	5	0,10,100,1000,10000	0.715466667	0.000650382	0.000812978
+eval_early_rl_e109	5	0,10,100,1000,10000	0.749066667	0.000653084	0.000816356
+eval_merged_rl_e119	5	0,10,100,1000,10000	0.774933333	0.000658062	0.000822578

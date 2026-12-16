@@ -1,0 +1,6 @@
+paths:
+  output_prefix: ${oc.env:RIPT_OUTPUT_DIR,./experiments}
+  data_prefix: ${oc.env:RIPT_DATA_DIR,./data}
+  
+common:
+  wandb_project: ript-vla

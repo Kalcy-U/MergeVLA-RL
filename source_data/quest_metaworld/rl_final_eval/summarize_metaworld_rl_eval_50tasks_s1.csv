@@ -1,0 +1,16 @@
+model,seed,success_rate,summary_path
+eval_best_rl_e119_50tasks,0,0.276,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_best_rl_e119_50tasks_seed0/0/run_001/wandb/run-20260713_140226-ov0zytby/files/wandb-summary.json
+eval_best_rl_e119_50tasks,10,0.27453333333333335,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_best_rl_e119_50tasks_seed10/10/run_001/wandb/run-20260713_231739-5o2r7ztj/files/wandb-summary.json
+eval_best_rl_e119_50tasks,100,0.2756,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_best_rl_e119_50tasks_seed100/100/run_001/wandb/run-20260714_000122-uxe93p1p/files/wandb-summary.json
+eval_best_rl_e119_50tasks,1000,0.26306666666666667,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_best_rl_e119_50tasks_seed1000/1000/run_001/wandb/run-20260714_004447-5pv8f8tx/files/wandb-summary.json
+eval_best_rl_e119_50tasks,10000,0.2672,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_best_rl_e119_50tasks_seed10000/run_002/wandb/run-20260714_012936-nv4w5981/files/wandb-summary.json
+eval_early_rl_e109_50tasks,0,0.38053333333333333,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_early_rl_e109_50tasks_seed0/0/run_000/wandb/run-20260713_013215-86scd2zz/files/wandb-summary.json
+eval_early_rl_e109_50tasks,10,0.3724,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_early_rl_e109_50tasks_seed10/10/run_001/wandb/run-20260713_145948-teymdci8/files/wandb-summary.json
+eval_early_rl_e109_50tasks,100,0.3797333333333333,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_early_rl_e109_50tasks_seed100/100/run_000/wandb/run-20260713_155148-igz7ts7g/files/wandb-summary.json
+eval_early_rl_e109_50tasks,1000,0.36933333333333335,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_early_rl_e109_50tasks_seed1000/1000/run_000/wandb/run-20260713_214828-6u56b92y/files/wandb-summary.json
+eval_early_rl_e109_50tasks,10000,0.38133333333333336,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_early_rl_e109_50tasks_seed10000/run_000/wandb/run-20260713_223952-opo3b20s/files/wandb-summary.json
+eval_merged_rl_e119_50tasks,0,0.3473333333333333,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_merged_rl_e119_50tasks_seed0/0/run_001/wandb/run-20260714_021314-2hg8ncrg/files/wandb-summary.json
+eval_merged_rl_e119_50tasks,10,0.3413333333333333,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_merged_rl_e119_50tasks_seed10/10/run_000/wandb/run-20260714_025315-5fg4uebp/files/wandb-summary.json
+eval_merged_rl_e119_50tasks,100,0.3432,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_merged_rl_e119_50tasks_seed100/100/run_001/wandb/run-20260714_033332-10h5b4vz/files/wandb-summary.json
+eval_merged_rl_e119_50tasks,1000,0.33986666666666665,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_merged_rl_e119_50tasks_seed1000/1000/run_000/wandb/run-20260714_041318-lj4lh0sb/files/wandb-summary.json
+eval_merged_rl_e119_50tasks,10000,0.34413333333333335,experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45/eval_merged_rl_e119_50tasks_seed10000/run_002/wandb/run-20260714_045325-8h67r4my/files/wandb-summary.json

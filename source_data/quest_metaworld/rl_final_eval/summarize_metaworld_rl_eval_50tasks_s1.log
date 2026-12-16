@@ -1,0 +1,29 @@
+[info] root=experiments/metaworld/ML45_PRISE/quest/rl_eval_ML45
+[info] model_globs=['eval_early_rl_e109_50tasks_seed*', 'eval_best_rl_e119_50tasks_seed*', 'eval_merged_rl_e119_50tasks_seed*']
+[info] success_key=rollout/overall_success_rate
+
+Per-seed overall success rates
+model	seed	overall_success_rate
+eval_best_rl_e119_50tasks	0	0.276000000
+eval_best_rl_e119_50tasks	10	0.274533333
+eval_best_rl_e119_50tasks	100	0.275600000
+eval_best_rl_e119_50tasks	1000	0.263066667
+eval_best_rl_e119_50tasks	10000	0.267200000
+eval_early_rl_e109_50tasks	0	0.380533333
+eval_early_rl_e109_50tasks	10	0.372400000
+eval_early_rl_e109_50tasks	100	0.379733333
+eval_early_rl_e109_50tasks	1000	0.369333333
+eval_early_rl_e109_50tasks	10000	0.381333333
+eval_merged_rl_e119_50tasks	0	0.347333333
+eval_merged_rl_e119_50tasks	10	0.341333333
+eval_merged_rl_e119_50tasks	100	0.343200000
+eval_merged_rl_e119_50tasks	1000	0.339866667
+eval_merged_rl_e119_50tasks	10000	0.344133333
+
+Aggregate across seeds
+model	n_seeds	seeds	mean	variance_population	variance_sample
+eval_best_rl_e119_50tasks	5	0,10,100,1000,10000	0.271280000	0.000027126	0.000033908
+eval_early_rl_e109_50tasks	5	0,10,100,1000,10000	0.376666667	0.000023623	0.000029529
+eval_merged_rl_e119_50tasks	5	0,10,100,1000,10000	0.343173333	0.000006510	0.000008137
+
+[info] wrote per-seed CSV: /path/to/project/clean_exp/paper/source_data/quest_metaworld/rl_final_eval/summarize_metaworld_rl_eval_50tasks_s1.csv

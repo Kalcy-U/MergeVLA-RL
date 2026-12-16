@@ -1,0 +1,11 @@
+| epoch | variant | seen_40_mean | unseen_5_mean | finetuned_5_mean |
+| --- | --- | --- | --- | --- |
+| 0 | eval_only_pretrained | 0.8393 | 0.1773 | 0.0573 |
+| 1 | eval_only_sft_e001 | 0.4537 | 0.2187 | 0.2680 |
+| 10 | eval_only_sft_e010 | 0.4435 | 0.1987 | 0.3640 |
+| 40 | eval_only_sft_e040 | 0.3873 | 0.1893 | 0.4293 |
+| 70 | eval_only_sft_e070 | 0.3272 | 0.1373 | 0.4240 |
+| 100 | eval_only_sft_e100 | 0.2885 | 0.1733 | 0.4373 |
+| 130 | eval_only_sft_e130 | 0.2867 | 0.1600 | 0.4613 |
+| 160 | eval_only_sft_e160 | 0.2613 | 0.1667 | 0.4493 |
+| 190 | eval_only_sft_e190 | 0.2663 | 0.1547 | 0.4453 |

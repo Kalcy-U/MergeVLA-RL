@@ -1,0 +1,18 @@
+defaults:
+  - metaworld_base
+  - _self_
+
+benchmark_name: ML45_PRISE
+mode: test
+n_tasks: 50
+demos_per_env: 5
+rollouts_per_env: 50
+
+# The demo dataset is only used to drive task-id sampling over the 5 test tasks;
+# rollouts come from the live env (reset via set_task). A small seq_len keeps the
+# (short) MetaWorld demos loadable; collate_fn_metaworld discards the sequences.
+dataset:
+  seq_len: ${algo.skill_block_size}
+
+env_runner:
+  _target_: ript.env_runner.metaworld_runner.MetaWorldRunner_rl
